@@ -2,7 +2,7 @@
 title: "Request a Clear Fault-Report Format Before Ordering an Electric Motorcycle"
 description: "A dealer checklist for the information to send when a customer reports an electric-motorcycle symptom."
 category: "Insights"
-draft: true
+draft: false
 reviewStatus: ready
 reviewedOn: 2026-11-25
 releaseApproved: true
