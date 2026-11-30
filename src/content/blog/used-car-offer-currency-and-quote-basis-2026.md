@@ -2,7 +2,7 @@
 title: "Name the Currency and Quote Basis in a Vehicle Comparison"
 description: "A checklist for making two vehicle sourcing offers easier to compare."
 category: "Insights"
-draft: true
+draft: false
 reviewStatus: ready
 reviewedOn: 2026-11-25
 releaseApproved: true
