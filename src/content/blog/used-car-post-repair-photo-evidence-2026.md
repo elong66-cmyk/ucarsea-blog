@@ -2,7 +2,7 @@
 title: "Ask Which Used-Car Photos Were Taken After the Reported Repair"
 description: "A short checklist for comparing a seller’s repair disclosure with the photos of the vehicle you are considering."
 category: "Insights"
-draft: true
+draft: false
 reviewStatus: ready
 reviewedOn: 2026-11-25
 releaseApproved: true
