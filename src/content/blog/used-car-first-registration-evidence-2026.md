@@ -2,7 +2,7 @@
 title: "Record the First Registration Date Before You Shortlist a Used Car"
 description: "A buyer’s checklist for matching the model year and first registration date to the correct used vehicle."
 category: "Insights"
-draft: true
+draft: false
 reviewStatus: ready
 reviewedOn: 2026-11-25
 releaseApproved: true
