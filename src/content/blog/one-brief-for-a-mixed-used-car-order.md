@@ -2,11 +2,11 @@
 title: "How to Write One Sourcing Brief for a Mixed Used-Car Order"
 description: "Give your supplier one destination and a separate set of requirements for each car or model group."
 category: "Insights"
-draft: true
+draft: false
 reviewStatus: ready
 reviewedOn: 2026-11-26
 releaseApproved: true
-pubDate: 2026-12-04
+pubDate: 2026-12-05
 ---
 
 A dealer may want two compact sedans and one family SUV for the same destination. Put them in one enquiry with separate rows. A single line that says “three cars under budget” leaves the supplier guessing which requirement belongs to which vehicle.
