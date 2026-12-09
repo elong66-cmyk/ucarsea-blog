@@ -2,11 +2,11 @@
 title: "Record Who Can Confirm a Vehicle Quote Before You Share It With Your Team"
 description: "Help a dealer's purchasing, sales and logistics teams use the same version of a China vehicle quote."
 category: "Insights"
-draft: true
+draft: false
 reviewStatus: ready
 reviewedOn: 2026-11-26
 releaseApproved: true
-pubDate: 2026-12-08
+pubDate: 2026-12-09
 ---
 
 The person who finds a vehicle, the person who checks the destination costs and the person who approves the purchase may be three different people. Record who can confirm each part of the quote so your supplier knows which message is a decision and who can approve a change.
