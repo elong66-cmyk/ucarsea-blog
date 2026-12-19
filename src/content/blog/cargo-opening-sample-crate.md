@@ -2,7 +2,7 @@
 title: "Will the cargo opening fit your sample crate?"
 description: "Check the tailgate opening and seat layout against the crate your buyer needs to load."
 category: "Insights"
-draft: true
+draft: false
 reviewStatus: ready
 reviewedOn: 2026-12-17
 releaseApproved: true
