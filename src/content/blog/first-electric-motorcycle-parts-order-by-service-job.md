@@ -2,7 +2,7 @@
 title: "Build a dealer’s first electric motorcycle parts order around known jobs"
 description: "Start with workshop service jobs and use a small trial order to check parts fit and demand."
 category: "Insights"
-draft: true
+draft: false
 reviewStatus: ready
 reviewedOn: 2026-12-17
 releaseApproved: true
