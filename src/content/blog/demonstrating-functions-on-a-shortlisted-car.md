@@ -2,7 +2,7 @@
 title: "Check which functions work on the shortlisted vehicle"
 description: "Ask for a short demonstration of the exact used-car features that matter to your buyer."
 category: "Insights"
-draft: true
+draft: false
 reviewStatus: ready
 reviewedOn: 2026-12-17
 releaseApproved: true
