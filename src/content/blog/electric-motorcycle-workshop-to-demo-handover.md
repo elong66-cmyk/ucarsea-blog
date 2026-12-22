@@ -2,7 +2,7 @@
 title: "What should the workshop hand over before an electric motorcycle demo?"
 description: "Give the workshop and sales team a handover checklist for each electric motorcycle demonstration."
 category: "Insights"
-draft: true
+draft: false
 reviewStatus: ready
 reviewedOn: 2026-12-17
 releaseApproved: true
