@@ -2,7 +2,7 @@
 title: "What should a buyer do when two platforms list the same used car?"
 description: "Match the exact vehicle and compare seller evidence when the same used car appears in two listings."
 category: "Insights"
-draft: true
+draft: false
 reviewStatus: ready
 reviewedOn: 2026-12-17
 releaseApproved: true
