@@ -2,7 +2,7 @@
 title: "Who will control the app on an electric motorcycle demo unit?"
 description: "Confirm who controls the app on a connected demo motorcycle and how access transfers when the bike is sold."
 category: "Insights"
-draft: true
+draft: false
 reviewStatus: ready
 reviewedOn: 2026-12-17
 releaseApproved: true
