@@ -2,7 +2,7 @@
 title: "How should a used-car quote change when the order ships in two batches?"
 description: "Check the revised vehicle list, charges and handover records when an order ships in two batches."
 category: "Insights"
-draft: true
+draft: false
 reviewStatus: ready
 reviewedOn: 2026-12-17
 releaseApproved: true
