@@ -2,7 +2,7 @@
 title: "The seller says 70,000 km. What should the dashboard photo show?"
 description: "Ask for the total reading, its unit and the date. Keep the seller’s figure and the dashboard evidence together when you compare used cars."
 category: "Inspection"
-draft: true
+draft: false
 reviewStatus: ready
 reviewedOn: 2026-12-22
 releaseApproved: true
